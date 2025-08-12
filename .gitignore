@@ -1,0 +1,54 @@
+# Build results
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+
+# Rider IDE
+.idea/
+
+# NuGet packages
+*.nupkg
+packages/
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# Publish outputs
+publish/
+
+# DotCover files
+*.dotCover
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Resharper
+_ReSharper*/
+
+# IIS Express
+/.vs/
+
+# Azure Functions
+local.settings.json
+
+# Entity Framework Core
+*.db
+*.sqlite
+
+# ASP.NET Core runtime
+wwwroot/lib/
+
+# User secrets
+secrets.json
